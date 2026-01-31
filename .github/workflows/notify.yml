@@ -2,7 +2,7 @@ name: Album Notifier
 
 on:
   schedule:
-    - cron: '0 12 * * 1-5' # 8am Eastern, Mon-Fri
+    - cron: '30 5 * * 1-5' # 12:30am/1:30am Eastern, Mon-Fri
   workflow_dispatch:
 
 jobs:
